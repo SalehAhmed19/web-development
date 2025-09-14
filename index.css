@@ -1,0 +1,13 @@
+.btn-primary {
+  cursor: pointer;
+  background: #0b5ed7;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  color: #fff;
+  text-decoration: none;
+}
+.btn-primary:hover {
+  background: #013076;
+  transition: all 0.5ms;
+}
